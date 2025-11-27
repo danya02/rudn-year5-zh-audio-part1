@@ -1,1 +1,29 @@
-{"segments": [{"start": 1164, "end": 1747, "text": "\u4e09"}, {"start": 3642, "end": 5955, "text": "\u60a8 \u597d\u4f60\u597d"}, {"start": 6690, "end": 11965, "text": "\u60a8 \u662f \u674e \u8001\u5e08 \u5417\u6211 \u4e0d\u662f \u674e \u8001\u5e08 \u4ed6 \u662f \u674e \u8001\u5e08"}, {"start": 12945, "end": 13987, "text": "\u674e \u8001\u5e08 \u597d"}, {"start": 15161, "end": 15938, "text": "\u60a8 \u597d"}]}
+{
+    "segments": [
+        {
+            "start": 914,
+            "end": 2247,
+            "text": "\u4e09"
+        },
+        {
+            "start": 3392,
+            "end": 6455,
+            "text": "\u60a8 \u597d\u4f60\u597d"
+        },
+        {
+            "start": 6440,
+            "end": 12465,
+            "text": "\u60a8 \u662f \u674e \u8001\u5e08 \u5417\u6211 \u4e0d\u662f \u674e \u8001\u5e08 \u4ed6 \u662f \u674e \u8001\u5e08"
+        },
+        {
+            "start": 12695,
+            "end": 14487,
+            "text": "\u674e \u8001\u5e08 \u597d"
+        },
+        {
+            "start": 14911,
+            "end": 16438,
+            "text": "\u60a8 \u597d"
+        }
+    ]
+}

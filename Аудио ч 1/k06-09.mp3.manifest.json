@@ -1,1 +1,314 @@
-{"segments": [{"start": 1515, "end": 2543, "text": "\u4e00\u70b9\u4e09"}, {"start": 3499, "end": 8431, "text": "\u8ddf \u8bfb \u4e0b\u9762 \u7684 \u97f3\u8282 \u6ce8\u610f \u97f5\u6bcd \u7684 \u4e0d\u540c"}, {"start": 10468, "end": 11107, "text": "\u4e00"}, {"start": 12409, "end": 13215, "text": "\u521b"}, {"start": 14420, "end": 15309, "text": "\u7a7f"}, {"start": 16693, "end": 17420, "text": "\u4e8c"}, {"start": 18414, "end": 19171, "text": "\u884c"}, {"start": 20559, "end": 21351, "text": "\u964d"}, {"start": 23148, "end": 23787, "text": "\u4e09"}, {"start": 24780, "end": 25826, "text": "\u611f\u6069"}, {"start": 27290, "end": 28436, "text": "\u6c5e"}, {"start": 30414, "end": 31047, "text": "\u56db"}, {"start": 32416, "end": 33104, "text": "\u89c1"}, {"start": 34481, "end": 35165, "text": "\u5c06"}, {"start": 37526, "end": 38445, "text": "\u4e94"}, {"start": 39502, "end": 40491, "text": "\u8364"}, {"start": 41587, "end": 42648, "text": "\u80f8"}, {"start": 44438, "end": 45099, "text": "\u4e00"}, {"start": 46305, "end": 47074, "text": "\u548c"}, {"start": 48306, "end": 49170, "text": "\u548c"}, {"start": 50539, "end": 51257, "text": "\u4e03"}, {"start": 52120, "end": 53126, "text": "\u665a\u5b89"}, {"start": 53802, "end": 54899, "text": "\u7a33"}, {"start": 56187, "end": 56928, "text": "\u516b"}, {"start": 58086, "end": 58757, "text": "\u7b28"}, {"start": 60279, "end": 60947, "text": "\u8e66"}, {"start": 62869, "end": 63739, "text": "\u811a"}, {"start": 65016, "end": 65835, "text": "\u6625"}, {"start": 66806, "end": 67726, "text": "\u7ea2"}, {"start": 69071, "end": 69791, "text": "\u4e60"}, {"start": 70951, "end": 71760, "text": "\u4eba"}, {"start": 72859, "end": 74046, "text": "\u4eba"}, {"start": 75896, "end": 76653, "text": "\u5341 \u4e00"}, {"start": 77556, "end": 78625, "text": "\u62a5\u6069"}, {"start": 79473, "end": 80583, "text": "\u78a7\u83b9"}, {"start": 82161, "end": 82932, "text": "\u662f \u4e8c"}, {"start": 84237, "end": 85208, "text": "\u7b11"}, {"start": 86545, "end": 87256, "text": "\u7eed"}, {"start": 89490, "end": 90317, "text": "\u5341 \u4e09"}, {"start": 90965, "end": 91986, "text": "\u5fc3"}, {"start": 93361, "end": 94397, "text": "\u661f"}, {"start": 95823, "end": 96588, "text": "\u5341 \u56db"}, {"start": 97921, "end": 98683, "text": "\u738b"}, {"start": 100053, "end": 100863, "text": "\u8fd8"}, {"start": 102652, "end": 103747, "text": "\u5341 \u4e94"}, {"start": 104706, "end": 105659, "text": "\u5708"}, {"start": 106901, "end": 107889, "text": "\u541b"}, {"start": 109004, "end": 109790, "text": "\u77f3\u6599"}, {"start": 110930, "end": 111720, "text": "\u554a"}, {"start": 113093, "end": 113821, "text": "\u544a"}, {"start": 115812, "end": 116679, "text": "\u5341 \u4e03"}, {"start": 117911, "end": 118862, "text": "\u51a4"}, {"start": 119899, "end": 120937, "text": "\u6655"}, {"start": 122335, "end": 123173, "text": "\u5341 \u516b"}, {"start": 124314, "end": 125151, "text": "\u7a77"}, {"start": 126575, "end": 127353, "text": "\u7fa4"}, {"start": 129122, "end": 130233, "text": "\u5341 \u4e5d"}, {"start": 130978, "end": 131952, "text": "\u665a\u5b89"}, {"start": 132849, "end": 133948, "text": "\u7f51"}, {"start": 135186, "end": 136140, "text": "\u4e8c \u5341"}, {"start": 137394, "end": 138065, "text": "\u5fcc"}, {"start": 139319, "end": 140038, "text": "\u81f4\u8fdc"}]}
+{
+    "segments": [
+        {
+            "start": 1265,
+            "end": 3043,
+            "text": "\u4e00\u70b9\u4e09"
+        },
+        {
+            "start": 3249,
+            "end": 8931,
+            "text": "\u8ddf \u8bfb \u4e0b\u9762 \u7684 \u97f3\u8282 \u6ce8\u610f \u97f5\u6bcd \u7684 \u4e0d\u540c"
+        },
+        {
+            "start": 10218,
+            "end": 11607,
+            "text": "\u4e00"
+        },
+        {
+            "start": 12159,
+            "end": 13715,
+            "text": "\u521b"
+        },
+        {
+            "start": 14170,
+            "end": 15809,
+            "text": "\u7a7f"
+        },
+        {
+            "start": 16443,
+            "end": 17920,
+            "text": "\u4e8c"
+        },
+        {
+            "start": 18164,
+            "end": 19671,
+            "text": "\u884c"
+        },
+        {
+            "start": 20309,
+            "end": 21851,
+            "text": "\u964d"
+        },
+        {
+            "start": 22898,
+            "end": 24287,
+            "text": "\u4e09"
+        },
+        {
+            "start": 24530,
+            "end": 26326,
+            "text": "\u611f\u6069"
+        },
+        {
+            "start": 27040,
+            "end": 28936,
+            "text": "\u6c5e"
+        },
+        {
+            "start": 30164,
+            "end": 31547,
+            "text": "\u56db"
+        },
+        {
+            "start": 32166,
+            "end": 33604,
+            "text": "\u89c1"
+        },
+        {
+            "start": 34231,
+            "end": 35665,
+            "text": "\u5c06"
+        },
+        {
+            "start": 37276,
+            "end": 38945,
+            "text": "\u4e94"
+        },
+        {
+            "start": 39252,
+            "end": 40991,
+            "text": "\u8364"
+        },
+        {
+            "start": 41337,
+            "end": 43148,
+            "text": "\u80f8"
+        },
+        {
+            "start": 44188,
+            "end": 45599,
+            "text": "\u4e00"
+        },
+        {
+            "start": 46055,
+            "end": 47574,
+            "text": "\u548c"
+        },
+        {
+            "start": 48056,
+            "end": 49670,
+            "text": "\u548c"
+        },
+        {
+            "start": 50289,
+            "end": 51757,
+            "text": "\u4e03"
+        },
+        {
+            "start": 51870,
+            "end": 53626,
+            "text": "\u665a\u5b89"
+        },
+        {
+            "start": 53552,
+            "end": 55399,
+            "text": "\u7a33"
+        },
+        {
+            "start": 55937,
+            "end": 57428,
+            "text": "\u516b"
+        },
+        {
+            "start": 57836,
+            "end": 59257,
+            "text": "\u7b28"
+        },
+        {
+            "start": 60029,
+            "end": 61447,
+            "text": "\u8e66"
+        },
+        {
+            "start": 62619,
+            "end": 64239,
+            "text": "\u811a"
+        },
+        {
+            "start": 64766,
+            "end": 66335,
+            "text": "\u6625"
+        },
+        {
+            "start": 66556,
+            "end": 68226,
+            "text": "\u7ea2"
+        },
+        {
+            "start": 68821,
+            "end": 70291,
+            "text": "\u4e60"
+        },
+        {
+            "start": 70701,
+            "end": 72260,
+            "text": "\u4eba"
+        },
+        {
+            "start": 72609,
+            "end": 74546,
+            "text": "\u4eba"
+        },
+        {
+            "start": 75646,
+            "end": 77153,
+            "text": "\u5341 \u4e00"
+        },
+        {
+            "start": 77306,
+            "end": 79125,
+            "text": "\u62a5\u6069"
+        },
+        {
+            "start": 79223,
+            "end": 81083,
+            "text": "\u78a7\u83b9"
+        },
+        {
+            "start": 81911,
+            "end": 83432,
+            "text": "\u662f \u4e8c"
+        },
+        {
+            "start": 83987,
+            "end": 85708,
+            "text": "\u7b11"
+        },
+        {
+            "start": 86295,
+            "end": 87756,
+            "text": "\u7eed"
+        },
+        {
+            "start": 89240,
+            "end": 90817,
+            "text": "\u5341 \u4e09"
+        },
+        {
+            "start": 90715,
+            "end": 92486,
+            "text": "\u5fc3"
+        },
+        {
+            "start": 93111,
+            "end": 94897,
+            "text": "\u661f"
+        },
+        {
+            "start": 95573,
+            "end": 97088,
+            "text": "\u5341 \u56db"
+        },
+        {
+            "start": 97671,
+            "end": 99183,
+            "text": "\u738b"
+        },
+        {
+            "start": 99803,
+            "end": 101363,
+            "text": "\u8fd8"
+        },
+        {
+            "start": 102402,
+            "end": 104247,
+            "text": "\u5341 \u4e94"
+        },
+        {
+            "start": 104456,
+            "end": 106159,
+            "text": "\u5708"
+        },
+        {
+            "start": 106651,
+            "end": 108389,
+            "text": "\u541b"
+        },
+        {
+            "start": 108754,
+            "end": 110290,
+            "text": "\u77f3\u6599"
+        },
+        {
+            "start": 110680,
+            "end": 112220,
+            "text": "\u554a"
+        },
+        {
+            "start": 112843,
+            "end": 114321,
+            "text": "\u544a"
+        },
+        {
+            "start": 115562,
+            "end": 117179,
+            "text": "\u5341 \u4e03"
+        },
+        {
+            "start": 117661,
+            "end": 119362,
+            "text": "\u51a4"
+        },
+        {
+            "start": 119649,
+            "end": 121437,
+            "text": "\u6655"
+        },
+        {
+            "start": 122085,
+            "end": 123673,
+            "text": "\u5341 \u516b"
+        },
+        {
+            "start": 124064,
+            "end": 125651,
+            "text": "\u7a77"
+        },
+        {
+            "start": 126325,
+            "end": 127853,
+            "text": "\u7fa4"
+        },
+        {
+            "start": 128872,
+            "end": 130733,
+            "text": "\u5341 \u4e5d"
+        },
+        {
+            "start": 130728,
+            "end": 132452,
+            "text": "\u665a\u5b89"
+        },
+        {
+            "start": 132599,
+            "end": 134448,
+            "text": "\u7f51"
+        },
+        {
+            "start": 134936,
+            "end": 136640,
+            "text": "\u4e8c \u5341"
+        },
+        {
+            "start": 137144,
+            "end": 138565,
+            "text": "\u5fcc"
+        },
+        {
+            "start": 139069,
+            "end": 140538,
+            "text": "\u81f4\u8fdc"
+        }
+    ]
+}

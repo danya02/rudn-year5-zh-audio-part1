@@ -1,1 +1,144 @@
-{"segments": [{"start": 1942, "end": 2470, "text": "\u4e8c"}, {"start": 3240, "end": 4551, "text": "\u8bed\u53e5 \u7ec3\u4e60"}, {"start": 5987, "end": 8915, "text": "\u4e8c\u70b9\u56db \u66ff\u6362 \u7ec3\u4e60"}, {"start": 11672, "end": 12232, "text": "\u4e00"}, {"start": 13492, "end": 15129, "text": "\u4f60 \u662f \u7c73\u838e \u5417"}, {"start": 16275, "end": 17640, "text": "\u6211 \u662f \u7c73\u838e"}, {"start": 19809, "end": 21516, "text": "\u4f60 \u662f \u674e\u660e \u5417"}, {"start": 22431, "end": 23875, "text": "\u6211 \u662f \u674e\u660e"}, {"start": 25971, "end": 28142, "text": "\u4f60 \u662f \u9a6c\u9053 \u540d \u5417"}, {"start": 28870, "end": 30472, "text": "\u6211 \u662f \u9a6c \u5927\u660e"}, {"start": 32374, "end": 35655, "text": "\u4f60 \u662f \u5b89\u5a1c \u5417 \u6211 \u662f \u5b89\u5a1c"}, {"start": 37645, "end": 39300, "text": "\u4f60 \u662f \u8001\u5e08 \u5417"}, {"start": 40157, "end": 41552, "text": "\u6211 \u662f \u8001\u5e08"}, {"start": 43221, "end": 44942, "text": "\u4f60 \u662f \u5de5\u4eba \u5417"}, {"start": 45478, "end": 46803, "text": "\u6211 \u662f \u5de5\u4eba"}, {"start": 50022, "end": 50708, "text": "\u4e8c"}, {"start": 52280, "end": 54131, "text": "\u4f60 \u662f \u5b89\u4e1c \u5417"}, {"start": 55561, "end": 58745, "text": "\u6211 \u4e0d\u662f \u5b89\u4e1c \u4ed6 \u662f \u5b89\u4e1c"}, {"start": 60124, "end": 62021, "text": "\u4f60 \u662f \u674e\u660e \u5417"}, {"start": 62962, "end": 66005, "text": "\u6211 \u4e0d\u662f \u674e\u660e \u4ed6 \u662f \u674e\u660e"}, {"start": 67823, "end": 69746, "text": "\u4f60 \u662f \u8d75\u4e1c \u5417"}, {"start": 70511, "end": 73602, "text": "\u6211 \u4e0d\u662f \u627e \u4e1c \u4ed6 \u662f \u8d75\u4e1c"}, {"start": 75541, "end": 77110, "text": "\u4f60 \u662f \u5b89\u5a1c \u5417"}, {"start": 78052, "end": 81036, "text": "\u6211 \u4e0d\u662f \u5b89\u5a1c \u5979 \u662f \u5b89\u5a1c"}, {"start": 81881, "end": 83602, "text": "\u4f60 \u662f \u8001\u5e08 \u5417"}, {"start": 84657, "end": 87939, "text": "\u6211 \u4e0d\u662f \u8001\u5e08 \u4ed6 \u662f \u8001\u5e08"}, {"start": 88849, "end": 90408, "text": "\u4f60 \u662f \u7c73\u838e \u5417"}, {"start": 91483, "end": 94828, "text": "\u6211 \u4e0d\u662f \u7c73\u6c99 \u4ed6 \u662f \u7c73\u838e"}]}
+{
+    "segments": [
+        {
+            "start": 1692,
+            "end": 2970,
+            "text": "\u4e8c"
+        },
+        {
+            "start": 2990,
+            "end": 5051,
+            "text": "\u8bed\u53e5 \u7ec3\u4e60"
+        },
+        {
+            "start": 5737,
+            "end": 9415,
+            "text": "\u4e8c\u70b9\u56db \u66ff\u6362 \u7ec3\u4e60"
+        },
+        {
+            "start": 11422,
+            "end": 12732,
+            "text": "\u4e00"
+        },
+        {
+            "start": 13242,
+            "end": 15629,
+            "text": "\u4f60 \u662f \u7c73\u838e \u5417"
+        },
+        {
+            "start": 16025,
+            "end": 18140,
+            "text": "\u6211 \u662f \u7c73\u838e"
+        },
+        {
+            "start": 19559,
+            "end": 22016,
+            "text": "\u4f60 \u662f \u674e\u660e \u5417"
+        },
+        {
+            "start": 22181,
+            "end": 24375,
+            "text": "\u6211 \u662f \u674e\u660e"
+        },
+        {
+            "start": 25721,
+            "end": 28642,
+            "text": "\u4f60 \u662f \u9a6c\u9053 \u540d \u5417"
+        },
+        {
+            "start": 28620,
+            "end": 30972,
+            "text": "\u6211 \u662f \u9a6c \u5927\u660e"
+        },
+        {
+            "start": 32124,
+            "end": 36155,
+            "text": "\u4f60 \u662f \u5b89\u5a1c \u5417 \u6211 \u662f \u5b89\u5a1c"
+        },
+        {
+            "start": 37395,
+            "end": 39800,
+            "text": "\u4f60 \u662f \u8001\u5e08 \u5417"
+        },
+        {
+            "start": 39907,
+            "end": 42052,
+            "text": "\u6211 \u662f \u8001\u5e08"
+        },
+        {
+            "start": 42971,
+            "end": 45442,
+            "text": "\u4f60 \u662f \u5de5\u4eba \u5417"
+        },
+        {
+            "start": 45228,
+            "end": 47303,
+            "text": "\u6211 \u662f \u5de5\u4eba"
+        },
+        {
+            "start": 49772,
+            "end": 51208,
+            "text": "\u4e8c"
+        },
+        {
+            "start": 52030,
+            "end": 54631,
+            "text": "\u4f60 \u662f \u5b89\u4e1c \u5417"
+        },
+        {
+            "start": 55311,
+            "end": 59245,
+            "text": "\u6211 \u4e0d\u662f \u5b89\u4e1c \u4ed6 \u662f \u5b89\u4e1c"
+        },
+        {
+            "start": 59874,
+            "end": 62521,
+            "text": "\u4f60 \u662f \u674e\u660e \u5417"
+        },
+        {
+            "start": 62712,
+            "end": 66505,
+            "text": "\u6211 \u4e0d\u662f \u674e\u660e \u4ed6 \u662f \u674e\u660e"
+        },
+        {
+            "start": 67573,
+            "end": 70246,
+            "text": "\u4f60 \u662f \u8d75\u4e1c \u5417"
+        },
+        {
+            "start": 70261,
+            "end": 74102,
+            "text": "\u6211 \u4e0d\u662f \u627e \u4e1c \u4ed6 \u662f \u8d75\u4e1c"
+        },
+        {
+            "start": 75291,
+            "end": 77610,
+            "text": "\u4f60 \u662f \u5b89\u5a1c \u5417"
+        },
+        {
+            "start": 77802,
+            "end": 81536,
+            "text": "\u6211 \u4e0d\u662f \u5b89\u5a1c \u5979 \u662f \u5b89\u5a1c"
+        },
+        {
+            "start": 81631,
+            "end": 84102,
+            "text": "\u4f60 \u662f \u8001\u5e08 \u5417"
+        },
+        {
+            "start": 84407,
+            "end": 88439,
+            "text": "\u6211 \u4e0d\u662f \u8001\u5e08 \u4ed6 \u662f \u8001\u5e08"
+        },
+        {
+            "start": 88599,
+            "end": 90908,
+            "text": "\u4f60 \u662f \u7c73\u838e \u5417"
+        },
+        {
+            "start": 91233,
+            "end": 95328,
+            "text": "\u6211 \u4e0d\u662f \u7c73\u6c99 \u4ed6 \u662f \u7c73\u838e"
+        }
+    ]
+}
